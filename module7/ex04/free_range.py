@@ -1,16 +1,16 @@
 #!/usr/bin/env python3
-import sys 
+import sys
 
-param =sys.argv[1:]
+param = sys.argv[1:]
 
-param[1] =int(param[1])+1
-param[0] =int(param[0])
+if len(param) != 2:
+    print("none")
+else:
+    first = int(param[0])
+    second = int(param[1])
 
-if param[0] > param[1]:
-	print("The first Number is larger than the second.Try again, using so that the first number is smaller than the second, Like 1 and 10.")
-else: 
-	if len(param) == 2:
-		numbers = list(range(param[0],param[1]))
-		print(numbers)
-	else:
-		print("none")
+    if first >= second:
+        print("The first number is larger than or equal to the second. Try again, using smaller first number.")
+    else:
+        numbers = list(range(first, second + 1))
+        print(numbers)
